@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+kubernetes/mongodb-secrets.yaml
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
